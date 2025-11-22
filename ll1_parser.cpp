@@ -1,5 +1,4 @@
 #include <iostream>
-<parameter name="text">#include <iostream>
 #include <stack>
 #include <string>
 #include <map>
